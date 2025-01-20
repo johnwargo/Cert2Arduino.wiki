@@ -58,7 +58,7 @@ To use the utility, you must download a server's public key into a `.pem` or `.c
 
 With the file in-hand, navigate to the utility at [Cert2Arduino](https://cert2arduino.netlify.app/). You'll see an interface similar to the following:
 
-![Application Main Page](images/figure-01.png)
+[[https://github.com/johnwargo/Cert2Arduino/blob/main/img/figure-01.png|alt=Application Main Page]]
 
 Enter a name for the certificate variable exposed by the generated header file (or accept the default "cert"). In this example, and the example generated file shown above, I used `cert`. You can use anything that you want here as long as it is a valid C variable name.
 
@@ -68,11 +68,11 @@ Reference: [C Variable Names (Identifiers)](https://www.w3schools.com/c/c_variab
 
 Next, click the **Chose File** button and navigate to the folder location where you stored the public certificate file. Select the file then click the **Open** button as shown in the example below. If you're on macOS or Linux, this may look a little different but the process is generally the same.
 
-![Chrome Browser Open File Dialog](images/figure-02.png)
+[[https://github.com/johnwargo/Cert2Arduino/blob/main/img/figure-02.png|alt=Chrome Browser Open File Dialog]]
 
 The app UI will update to show the contents of the selected certificate file.
 
-![Application Main Page again](images/figure-03.png)
+[[https://github.com/johnwargo/Cert2Arduino/blob/main/img/figure-03.png|alt=Application Main Page again]]
 
 Click the <strong>Generate Header File</strong> button and the app will prompt you to select the target folder and file name for the generated header file to the target file. 
 
