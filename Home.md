@@ -1,4 +1,4 @@
-A simple web application that allows visitors to convert a downloaded certificate file (a `.pem` or `.crt` file) into a header file you can use with an [[Espressif](https://www.espressif.com/)](https://www.espressif.com/) device (ESP-32, for example) in the Arduino IDE with the Arduino `WiFiClientSecure` library to make secure connections (HTTPS) to remote servers. Without access to the certificate, an Arduino sketch cannot connect to the remote server over a secure connection.
+A simple web application that allows visitors to convert a downloaded certificate file (a `.pem` or `.crt` file) into a header file you can use with an [Espressif](https://www.espressif.com/) device (ESP-32, for example) in the Arduino IDE with the Arduino `WiFiClientSecure` library to make secure connections (HTTPS) to remote servers. Without access to the certificate, an Arduino sketch cannot connect to the remote server over a secure connection.
 
 ## Background
 
