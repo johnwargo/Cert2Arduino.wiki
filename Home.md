@@ -66,6 +66,8 @@ Enter a name for the certificate variable exposed by the generated header file (
 
 Reference: [C Variable Names (Identifiers)](https://www.w3schools.com/c/c_variables_names.php).
 
+I found that the Arduino Compiler doesn't care if the file has the continuation character (`\`) appended at the end of each line (except for the last one), so I added a checkbox you can use to enable or disable that in the output.
+
 Next, click the **Chose File** button and navigate to the folder location where you stored the public certificate file. Select the file then click the **Open** button as shown in the example below. If you're on macOS or Linux, this may look a little different but the process is generally the same.
 
 [[https://github.com/johnwargo/Cert2Arduino/blob/main/images/figure-02.png|alt=Chrome Browser Open File Dialog]]
